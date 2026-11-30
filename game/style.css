@@ -1,0 +1,53 @@
+/* Solstice Clash — dark festival page styling */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 50% -10%, #3a1c4d 0%, rgba(58, 28, 77, 0) 60%),
+    radial-gradient(900px 420px at 85% 110%, #57240f 0%, rgba(87, 36, 15, 0) 55%),
+    #0b0714;
+  color: #f3e3bb;
+  font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 12px 40px;
+}
+
+.stage {
+  text-align: center;
+  max-width: 1000px;
+}
+
+canvas#game {
+  display: block;
+  margin: 0 auto;
+  width: min(96vw, 960px);
+  height: auto;
+  background: #160b26;
+  border: 3px solid #e8b64c;
+  border-radius: 14px;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.6),
+    0 0 34px rgba(232, 182, 76, 0.28),
+    0 22px 60px rgba(0, 0, 0, 0.65);
+}
+
+.hint {
+  margin: 16px auto 0;
+  max-width: 900px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #cbb27a;
+}
+
+.hint strong {
+  color: #ffd97a;
+  font-weight: 600;
+}
